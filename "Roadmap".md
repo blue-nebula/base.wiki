@@ -24,3 +24,24 @@ We have to re-engineer how to distribute the game data. In the AppImage, for exa
 It might make sense to avoid using `git` and anything GitHub/CI bound, as these are difficult to maintain. An alternative could be to simply put the data on an `rsync` server, and have clients use `rsync` and maybe even a small GUI to perform updates.
 
 For the beginning, shipping the data as part of the installation should be fine, as we just remain compatible with 1.6.
+
+
+## Menu changes
+
+The current menu is a bit overwhelming for beginners, and lacks docs where needed. We should re-engineer the menu to be more newcomer friendly. There should be documentation for everything (ideally in-game with tooltips, and maybe some guide on the Wiki or in a separate docs repository).
+
+
+## Documentation
+
+We should set up a [Sphinx-based](https://www.sphinx-doc.org/en/master/) online documentation of Red Eclipse, featuring the most important elements of gameplay, how to set up a server (including example configs for special ones, e.g., racing servers, edit, etc.), parkour (including the names of the moves; lingo is important, it makes it easier for people to discuss the topic), etc.
+
+A wiki appears to be easier at first, however most wikis aren't sustainable, the content is usually not published publicly (to have "backups" for example), and the textual and markup quality of serious documentation systems is a lot higher. Learning the language ([reST](https://docutils.sourceforge.io/rst.html)) isn't considered to be a big deal for people eager to help. Worst case, people can convert their texts from Markdown with [Pandoc](https://pandoc.org/).
+
+
+## Parkour tutorial
+
+Parkour (the very unique movement in Red Eclipse Legacy) is the greatest feature of the entire game. However, many newcomers don't immediately see that there is such a huge amount of possibilities to move through the maps with such a high pace.
+
+We should incorporate the parkour tutorial map "Tuto", made by [@bonifarz](https://github.com/bonifarz) and provided as free content [on GitHub](https://github.com/bonifarz/RE-race-maps/), into the game, providing an option in the main menu. Also, I could imagine offering a special server browser (maybe just with a suitable search filter) allowing users to visit any of the online tutorial servers.
+
+It is important to make the online training a first-class citizen next to offline training. "Tuto" is great, but being advised and guided by an experienced player on a server is most likely more helpful than plain offline practice. Therefore, offering both online and offline training is a good idea.
