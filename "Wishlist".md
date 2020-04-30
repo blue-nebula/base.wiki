@@ -1,1 +1,4 @@
 List of things that might be a good idea.
+
+
+- Make the damage text black/another color when you hit a team mate so you know you hit a team mate. This will provide a visual counterpart to the sound feedback you already get.
