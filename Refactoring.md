@@ -22,3 +22,4 @@
   - [ ] make clang --analyze quiet
   - [ ] make clang -Weverything quiet when disabling some warnings
   - [ ] make gcc -Wextra quiet when disabling some warnings
+- [ ] move all includes at start of the file
