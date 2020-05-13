@@ -31,7 +31,7 @@ seen:
 * *avoid* using macro as much as possible. If you need a macro, using an actual
   function is usually better;
 * all blocs (even of 1 line) *must* be surrounded with curly braces: no
-  `for(;foo;)bar;`;
+  'for(;foo;)bar;';
 * only 1 instruction per line. Some exceptions might make sense though;
 * long lines *should* be split, and proper alignment set (char limit is to be
   defined, but keep in mind not everyone have big screens nor good eyes, and
@@ -48,10 +48,10 @@ seen:
   * a specific enumeration where 0 means no error;
   * a boolean where false means no error;
 * avoid using internal containers, or patch them to add them STL-like API;
-* `new` and `delete` are forbiden. Use a container for dynamic allocation. If
-  you need class hierarchy in a container, Use `std::unique_ptr` and
-  `std::make_unique` instead of raw pointers;
-* no `std::shared_ptr` as they makes it harder to know which object is
+* 'new' and 'delete' are forbiden. Use a container for dynamic allocation. If
+  you need class hierarchy in a container, Use 'std::unique_ptr' and
+  'std::make_unique' instead of raw pointers;
+* no 'std::shared_ptr' as they makes it harder to know which object is
   responsible for creation and deletion;
 * avoid using raw pointers as much as possible (*must* only be used for some
   associations;
