@@ -16,6 +16,12 @@
   - [ ] loopjrev(m)
   - [ ] loopkrev(m)
   - [ ] looplrev(m)
+  - [ ] loopv(v)
+  - [ ] loopvj(v)
+  - [ ] loopvk(v)
+  - [ ] loopvrev(v)
+  - [ ] loopvjrev(v)
+  - [ ] loopvkrev(v)
 - [ ] Move functions into their struct/classes when it makes sense
   - [ ] struct clientinfo
 - [ ] clean compilers'warnings:
@@ -23,3 +29,6 @@
   - [ ] make clang -Weverything quiet when disabling some warnings
   - [ ] make gcc -Wextra quiet when disabling some warnings
 - [ ] move all includes at start of the file
+- [ ] build common interfaces for game modes. Affected targets may be:
+  - [ ] game/ai.cpp
+  - [ ] game/waypoint.cpp
