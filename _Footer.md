@@ -1,0 +1,1 @@
+Add easy way to setup custom "servers" so you can play with friends without having to join a public server
