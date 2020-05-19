@@ -18,3 +18,6 @@ List of things that might be a good idea.
 - allow giving bots more advanced instructions:
   - drop flag/pass bomb
   - stop following me
+- implement *local* statistics:
+  - precision with a specific weapon
+  - K/D ratio
