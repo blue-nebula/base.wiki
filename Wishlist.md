@@ -11,3 +11,4 @@ List of things that might be a good idea.
 - swap teams spawns on map symmetry changes, so that colors do not change (reduce player confusion)
 - Allow other thresholds than Never, 50% and 100% for voting
 - Allow different threshold settings for in-game and mid-game votings
+- Allow bots to take mines, grenades and rockets
