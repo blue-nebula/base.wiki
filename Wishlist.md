@@ -12,3 +12,9 @@ List of things that might be a good idea.
 - Allow other thresholds than Never, 50% and 100% for voting
 - Allow different threshold settings for in-game and mid-game votings
 - Allow bots to take mines, grenades and rockets
+- implement a voting option for game's durationn
+- allow a game to end when a team/player reach a certain score
+- bots should not be considered the same value as human when teamkilling (they're too dumb and sometimes one *must* kill them)
+- allow giving bots more advanced instructions:
+  - drop flag/pass bomb
+  - stop following me
