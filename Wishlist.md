@@ -21,3 +21,7 @@ List of things that might be a good idea.
 - implement *local* statistics:
   - precision with a specific weapon
   - K/D ratio
+- move bots in a different binary. Would allow:
+  - forbid client bots
+  - exploiting more than 1 CPU core
+  - scripted bots
