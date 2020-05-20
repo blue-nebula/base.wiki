@@ -24,7 +24,7 @@ List of things that might be a good idea.
 - implement *local* statistics:
   - precision with a specific weapon
   - K/D ratio
-  (can't be seen by other players, to prevent people being insulted/bullied/whateveryouwanttocallit because of their stats - MoonPadUSer)
+  - (can't be seen by other players, to prevent people being insulted/bullied/whateveryouwanttocallit because of their stats - MoonPadUSer)
 - move bots in a different binary. Would allow:
   - forbid client bots
   - exploiting more than 1 CPU core
