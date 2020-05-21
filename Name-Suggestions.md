@@ -2,6 +2,7 @@
 
 * Blue Eclipse
 * Green Eclipse
+* Golden Eclipse
 
 
 ### Other suggestions
