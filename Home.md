@@ -1,1 +1,3 @@
-Welcome to the base wiki!
+![](img/pzap.png)
+
+Welcome to the Red Eclipse Legacy wiki.
