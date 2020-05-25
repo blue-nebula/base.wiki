@@ -29,3 +29,6 @@ List of things that might be a good idea.
   - forbid client bots
   - exploiting more than 1 CPU core
   - scripted bots
+
+## Outside
+- Documentation/Tutorial for Edit-Mode
