@@ -4,7 +4,7 @@
 
 ### common stuff
 
-- [ ] decide of new name
+- [x] decide of new name
 - [ ] change logo according to theme and name
 
 ### in-game client
@@ -23,4 +23,4 @@
 
 - [ ] setup a forum or work together with a FOSS-friendly bunch of people to share some server space for that
 - [ ] change the github's repository names
-- [ ] change the github's team name
+- [x] change the github's team name
