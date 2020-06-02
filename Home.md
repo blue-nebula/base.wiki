@@ -1,3 +1,3 @@
-![](img/pzap.png)
+Welcome to the **Blue Nebula** wiki.
 
-Welcome to the Red Eclipse Legacy wiki.
+![](img/pzap.png)
