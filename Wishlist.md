@@ -6,7 +6,7 @@ List of things that might be a good idea.
 - Add Cancel button to loading screen.
 - Ability to change voice pitch (in character customization), so everybody can have his "own voice"
 - Add easy way to setup custom "servers" so you can play with friends without having to join a public server
-- implement autocompletion for players' names
+- implement autocompletion for players' names (in progress)
 - implement a voting option to enable/disable weapon set
 - implement a local mute (to ignore all messages from some players)
 - swap teams spawns on map symmetry changes, so that colors do not change (reduce player confusion)
