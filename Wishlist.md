@@ -11,25 +11,26 @@ List of things that might be a good idea.
 - [ ] implement a local mute (to ignore all messages from some players)
 - [ ] swap teams spawns on map symmetry changes, so that colors do not change (reduce player confusion)
 - [ ] Multi-Language Support
+- [x] Add option to hide incompatible servers
 
 ## In-Game (Gameplay)
-- Allow other thresholds than Never, 50% and 100% for voting
-- Allow different threshold settings for in-game and mid-game votings
-- Allow bots to take mines, grenades and rockets
-- implement a voting option for game's durationn
-- allow a game to end when a team/player reach a certain score
-- bots should not be considered the same value as human when teamkilling (they're too dumb and sometimes one *must* kill them)
-- allow giving bots more advanced instructions:
-  - drop flag/pass bomb
-  - stop following me
-- implement *local* statistics:
-  - precision with a specific weapon
-  - K/D ratio
-  - (can't be seen by other players, to prevent people being insulted/bullied/whateveryouwanttocallit because of their stats - MoonPadUSer)
-- move bots in a different binary. Would allow:
-  - forbid client bots
-  - exploiting more than 1 CPU core
-  - scripted bots
+- [ ] Allow other thresholds than Never, 50% and 100% for voting
+- [ ] Allow different threshold settings for in-game and mid-game votings
+- [ ] Allow bots to take mines, grenades and rockets
+- [ ] implement a voting option for game's durationn
+- [ ] allow a game to end when a team/player reach a certain score
+- [ ] bots should not be considered the same value as human when teamkilling (they're too dumb and sometimes one *must* kill them)
+- [ ] allow giving bots more advanced instructions:
+  - [ ] drop flag/pass bomb
+  - [ ] stop following me
+- [ ] implement *local* statistics:
+  - [ ] precision with a specific weapon
+  - [ ] K/D ratio
+  - [ ] (can't be seen by other players, to prevent people being insulted/bullied/whateveryouwanttocallit because of their stats - MoonPadUSer)
+- [ ] move bots in a different binary. Would allow:
+  - [ ] forbid client bots
+  - [ ] exploiting more than 1 CPU core
+  - [ ] scripted bots
 
 ## Outside
-- Documentation/Tutorial for Edit-Mode
+- [ ] Documentation/Tutorial for Edit-Mode
