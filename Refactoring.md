@@ -22,6 +22,7 @@
   - [ ] loopvrev(v)
   - [ ] loopvjrev(v)
   - [ ] loopvkrev(v)
+  - [ ] m_edit(a)
 - [ ] Move functions into their struct/classes when it makes sense
   - [ ] struct clientinfo
 - [ ] clean compilers'warnings:
