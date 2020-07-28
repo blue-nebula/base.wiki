@@ -4,6 +4,6 @@ TODO:
 
 - [ ] fonts (logo, headings, text body)
 - [ ] color scheme (background, foreground, text, etc.)
-- [ ] logo
+- [x] logo
 - [ ] how to use logo (e.g., a version for light and dark backgrounds)
 - [ ] how to write own name (e.g., always use bold font, etc.)
